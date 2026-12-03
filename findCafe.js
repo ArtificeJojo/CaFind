@@ -1,4 +1,4 @@
-const apiKey = process.env.MY_API_KEY;
+const apiKey = import.meta.env.MY_API_KEY;
 
 const useProxy = true;
 const proxy = "https://cors-anywhere.herokuapp.com";
