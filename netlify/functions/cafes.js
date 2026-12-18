@@ -14,7 +14,7 @@ export default async (req) => {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "X-Goog-Api-Key": Netlify.env.get("GOOGLE_MAPS_API_KEY"),
+      "X-Goog-Api-Key": Netlify.env.get("MY_API_KEY"),
       "X-Goog-FieldMask": "places.id,places.displayName,places.rating,places.photos",
     },
     body: JSON.stringify({
