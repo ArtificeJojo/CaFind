@@ -17,6 +17,9 @@ function getLocation() {
 }
 
 async function useLocation(lat, lng) {
+    const container = document.querySelector('.cards');
+    container.innerHTML = '<p>Finding cafes nearby...</p>';
+
     try {
         const response = await fetch(`/.netlify/functions/cafes?lat=${lat}&lng=${lng}`);
         const data = await response.json();
