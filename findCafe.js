@@ -24,7 +24,7 @@ async function useLocation(lat, lng) {
         if (data.places && data.places.length > 0)
             displayCards(data.places);
         else
-            alert("No cafes found nearby");
+            container.innerHTML = '<p>No cafes found nearby</p>';
     } catch (e) {
         console.error("Error fetching API:", e);
         alert("Failed to find cafes");
